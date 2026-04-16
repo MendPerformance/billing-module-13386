@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: billing-module-13386
+  namespace: MendPerformance
+  annotations:
+    github.com/project-slug: MendPerformance/billing-module-13386
+spec:
+  type: service
+  lifecycle: unknown
+  owner: mend.io
